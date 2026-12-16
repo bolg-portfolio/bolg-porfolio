@@ -1,0 +1,234 @@
+/* Commande 5 : les éléments se lisent de haut en bas.
+   Les colonnes et le smartphone seront travaillés ensuite. */
+
+/* 1. Polices : le chemin part du dossier css. */
+
+/* 2. Réglages de départ */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #171717;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+a {
+  color: #2c3039;
+  text-decoration: none;
+}
+
+/* 3. Largeur maximale du contenu, avec des marges intérieures */
+.conteneur {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 4. Textes et titres */
+h1, h2, h3 {
+  font-family: "Helvetica", Arial, sans-serif;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 48px;
+  margin: 0 0 16px;
+}
+
+h2 {
+  font-size: 32px;
+  color: #345c2d;
+  margin: 0 0 24px;
+}
+
+h3 {
+  font-size: 26px;
+  margin: 0 0 16px;
+}
+
+h4 {
+  font-size: 18px;
+  margin: 24px 0 8px;
+}
+
+p {
+  margin: 0 0 16px;
+  max-width: 760px;
+}
+
+ul {
+  padding-left: 24px;
+  margin: 0 0 24px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.metier {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* 5. Espaces entre les parties, sans mise en colonnes */
+.entete {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 24px 0;
+}
+
+.entete .conteneur {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Les liens deviennent des boutons */
+nav a {
+  display: inline-block;
+  padding: 20px 20px;
+  background-color: #f7f2d8;
+  color: #2c3039;
+  font-family: "Helvetica", Arial, sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a.actif {
+  background-color: #2c3039;
+  color: #f7f2d8;
+}
+
+.section {
+  padding-top: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid #6f8c5d;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.banniere {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  clip-path: inset(0 3% 0 3%);
+}
+
+.banniere video {
+  transition: transform 0.3s;
+}
+
+.banniere video:hover {
+  transform: scale(1.03);
+}
+
+.a-propos {
+  background-color: #f7f2d8;
+  padding: 220px 0;
+}
+
+.a-propos .conteneur {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.a-propos-texte {
+  width: 620px;
+}
+
+.a-propos-texte p {
+  text-align: justify;
+}
+
+.competences {
+  position: relative;
+  margin-top: -130px;
+  padding-bottom: 48px;
+  width: "1100";
+}
+
+.projet {
+  margin-bottom: 48px;
+}
+
+.projet-texte {
+  max-width: 760px;
+}
+
+.pied-page {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 24px 0;
+}
+
+/* 6. Images : proportions conservées, aucun agrandissement forcé */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 16px;
+}
+
+/* Les largeurs d’affichage des images sont indiquées dans le HTML. */
+
+.icone-outil {
+  width: 56px;
+}
+
+/* 7. Liens et bouton du cours 2 */
+a {
+  color: #345c2d;
+  text-decoration: underline;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.entete a, .pied-page a {
+  color: #000000;
+}
+
+.bouton {
+  display: inline-block;
+  background-color: #345c2d;
+  color: #fafaf6;
+  padding: 12px 20px;
+  text-decoration: none;
+}
+
+.bouton:hover {
+  text-decoration: underline;
+}
+
+/* Repères visibles pour les contenus absents de la remise. */
+.a-completer {
+  border-left: 3px solid #345c2d;
+  padding-left: 12px;
+  font-style: italic;
+}
+
